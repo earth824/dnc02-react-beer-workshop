@@ -1,16 +1,67 @@
-# React + Vite
+# Beer Shop — React Fundamentals Workshop
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A hands-on shopping cart project for learning React fundamentals. No external APIs — all data is local mock data.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** — UI library
+- **Vite 8** — build tool & dev server
+- **Tailwind CSS 4** — utility-first styling
+- **JavaScript** (no TypeScript)
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+pnpm install
+pnpm dev
+```
 
-## Expanding the ESLint configuration
+## Branch Guide
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Choose a branch based on how much guidance you want:
+
+| Branch | Who it's for | What you get |
+|--------|-------------|--------------|
+| `starter` | Needs full guidance | Step-by-step TODOs with code examples |
+| `guided` | Wants structure, not code | Numbered TODOs, no code examples |
+| `challenge` | Self-directed | Lab name + 1-line objective only |
+| `solution` | Instructor / reference | Fully implemented with best practices |
+
+```bash
+git checkout starter    # most guidance
+git checkout guided     # medium guidance
+git checkout challenge  # minimal hints
+git checkout solution   # completed reference
+```
+
+## Labs
+
+| Lab | Topic | Key Concept |
+|-----|-------|-------------|
+| 1 | JSX & Components | Extract reusable components from a monolith |
+| 2 | Props | Pass data into components from the parent |
+| 3 | Lists & Keys | Render arrays with `.map()` and `key` prop |
+| 4 | State & Events | `useState`, event handlers, lift state up |
+| 5 | Derived State & Conditional Rendering | Compute values from state, conditional JSX |
+
+## Project Structure
+
+```
+src/
+├── assets/            # beer product images
+├── data/
+│   └── products.js    # mock product data (instructor-provided)
+├── components/
+│   ├── CartItem.jsx
+│   ├── CartList.jsx
+│   ├── PromoCode.jsx
+│   └── OrderSummary.jsx
+├── App.jsx
+├── index.css
+└── main.jsx
+```
+
+## Promo Code
+
+Type `FIRST20` in the promo code field and click Apply to get 20% off.
+_(Available after completing Lab 5)_
