@@ -1,21 +1,9 @@
 // ============================================================
 // LAB 5 — Derived State & Conditional Rendering
 // ============================================================
-// Replace all hardcoded amounts with values from props,
-// and conditionally show the discount row.
-//
-// TODO 1: Accept props:
-//   subtotal  (number)
-//   discount  (number)
-//   shipping  (number)
-//   total     (number)
-//
-// TODO 2: Replace all hardcoded amounts with formatted prop values.
-//         Price formatting helper:
-//         (amount).toLocaleString('th-TH', { minimumFractionDigits: 2 })
-//
-// TODO 3: Only render the discount row when discount > 0.
-//         Hint: use {discount > 0 && <div>...</div>}
+// TODO 1: Accept { subtotal, discount, shipping, total } as props
+// TODO 2: Replace all hardcoded amounts with formatted prop values
+// TODO 3: Only render the discount row when discount > 0
 // ============================================================
 
 export default function OrderSummary() {

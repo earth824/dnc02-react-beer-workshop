@@ -1,40 +1,17 @@
 // ============================================================
 // LAB 3 — Lists & Keys
 // ============================================================
-// This component receives an array of cart items and renders
-// a <CartItem /> for each one using .map().
-//
-// TODO 1: Accept props: { items }
-//   export default function CartList({ items })
-//
-// TODO 2: Use .map() to render a <CartItem> for each item.
-//         Use item.product.id as the key prop:
-//
-//   {items.map((item) => (
-//     <CartItem
-//       key={item.product.id}
-//       product={item.product}
-//       quantity={item.quantity}
-//     />
-//   ))}
-//
-// TODO 3: Replace the hardcoded "(3 items)" with the live count:
-//   ({items.length} items)
-//
+// TODO 1: Accept { items } as props
+// TODO 2: Render a <CartItem /> for each item using .map()
+//         Use item.product.id as the key prop
+// TODO 3: Replace "(3 items)" with the live items.length count
+// ============================================================
+
 // ============================================================
 // LAB 4 — State & Events (continued)
 // ============================================================
-// TODO 4: Also accept onIncrease and onDecrease from props:
-//   export default function CartList({ items, onIncrease, onDecrease })
-//
-// TODO 5: Pass the callbacks through to each <CartItem>:
-//   <CartItem
-//     key={item.product.id}
-//     product={item.product}
-//     quantity={item.quantity}
-//     onIncrease={() => onIncrease(item.product.id)}
-//     onDecrease={() => onDecrease(item.product.id)}
-//   />
+// TODO 4: Also accept onIncrease and onDecrease as props
+// TODO 5: Pass them through to each <CartItem /> using arrow functions
 // ============================================================
 
 import CartItem from './CartItem';
