@@ -5,159 +5,32 @@ import sapporo from './assets/sapporo.jpg';
 // ============================================================
 // LAB 1 — JSX & Components
 // ============================================================
-// Component shell files are pre-created in src/components/.
-// Your job:
-//
-// TODO 1: Open src/components/CartItem.jsx and move the
-//         cart item JSX there (one item block). No props yet.
-//
-// TODO 2: Open src/components/PromoCode.jsx and move the
-//         promo code card JSX there. No props yet.
-//
-// TODO 3: Open src/components/OrderSummary.jsx and move the
-//         order summary card JSX there. No props yet.
-//
-// TODO 4: Add these imports at the top of this file:
-//   import CartItem from './components/CartItem';
-//   import PromoCode from './components/PromoCode';
-//   import OrderSummary from './components/OrderSummary';
-//
-// TODO 5: Replace the 3 cart item blocks with 3 component calls:
-//   <CartItem />
-//   <CartItem />
-//   <CartItem />
-//   (All 3 show Kirin for now — we fix the data in Lab 2)
-//
-// TODO 6: Replace the promo code section with <PromoCode />
-// TODO 7: Replace the order summary section with <OrderSummary />
-//
-// Goal: the UI should look identical (layout-wise) before and after.
+// Break this monolith into reusable React components.
+// Shell files are ready in src/components/.
 // ============================================================
 
 // ============================================================
 // LAB 2 — Props
 // ============================================================
-// TODO 1: Import products data (add below the asset imports):
-//   import { products } from './data/products';
-//
-// TODO 2: Remove the 3 image imports above (kirin, budweiser, sapporo)
-//         — the image data now comes from products.js.
-//
-// TODO 3: Replace the 3 <CartItem /> calls with prop-passing versions:
-//   <CartItem product={products[0]} quantity={2} />
-//   <CartItem product={products[1]} quantity={1} />
-//   <CartItem product={products[2]} quantity={1} />
+// Drive CartItem with data from src/data/products.js
 // ============================================================
 
 // ============================================================
 // LAB 3 — Lists & Keys
 // ============================================================
-// TODO 1: Import CartList (add to imports):
-//   import CartList from './components/CartList';
-//
-// TODO 2: Create an initialItems array just above the return statement:
-//   const initialItems = [
-//     { product: products[0], quantity: 2 },
-//     { product: products[1], quantity: 1 },
-//     { product: products[2], quantity: 1 },
-//   ];
-//
-// TODO 3: Replace the inner card wrapper AND the 3 <CartItem /> calls
-//         with a single <CartList /> (CartList already includes the card wrapper):
-//
-//   BEFORE (inside the left column div):
-//     <div className="flex-2">
-//       <div className="flex flex-col gap-6 rounded-xl border border-gray-200 p-6">
-//         <h3>Shopping Cart (3 items)</h3>
-//         <div className="divide-y divide-gray-200">
-//           <CartItem ... /> x3
-//         </div>
-//       </div>
-//     </div>
-//
-//   AFTER:
-//     <div className="flex-2">
-//       <CartList items={initialItems} />
-//     </div>
+// Render cart items dynamically from an array using .map()
 // ============================================================
 
 // ============================================================
 // LAB 4 — State & Events
 // ============================================================
-// TODO 1: Import useState (update the react import):
-//   import { useState } from 'react';
-//
-// TODO 2: Replace the initialItems const with state:
-//   const [cartItems, setCartItems] = useState([
-//     { product: products[0], quantity: 2 },
-//     { product: products[1], quantity: 1 },
-//     { product: products[2], quantity: 1 },
-//   ]);
-//
-// TODO 3: Write handleIncrease(productId) inside App:
-//   function handleIncrease(productId) {
-//     setCartItems(prev =>
-//       prev.map(item =>
-//         item.product.id === productId
-//           ? { ...item, quantity: item.quantity + 1 }
-//           : item
-//       )
-//     );
-//   }
-//
-// TODO 4: Write handleDecrease(productId) inside App:
-//   - Decrement quantity by 1
-//   - If quantity reaches 0, remove that item using .filter()
-//
-// TODO 5: Pass handlers to <CartList>:
-//   <CartList
-//     items={cartItems}
-//     onIncrease={handleIncrease}
-//     onDecrease={handleDecrease}
-//   />
+// Make the +/- buttons functional with useState
 // ============================================================
 
 // ============================================================
 // LAB 5 — Derived State & Conditional Rendering
 // ============================================================
-// TODO 1: Compute subtotal (no useState needed — derive from cartItems):
-//   const subtotal = cartItems.reduce(
-//     (sum, item) => sum + item.product.price * item.quantity,
-//     0
-//   );
-//
-// TODO 2: Add a shipping constant:
-//   const SHIPPING = 100;
-//
-// TODO 3: Add promo code state:
-//   const [promoCode, setPromoCode] = useState('');
-//
-// TODO 4: Compute discount:
-//   const discount = promoCode === 'FIRST20' ? subtotal * 0.2 : 0;
-//
-// TODO 5: Compute total:
-//   const total = subtotal - discount + SHIPPING;
-//
-// TODO 6: Show "Your cart is empty" when cartItems is empty:
-//   {cartItems.length === 0
-//     ? <p className="text-gray-400 text-center py-8">Your cart is empty</p>
-//     : <CartList items={cartItems} onIncrease={handleIncrease} onDecrease={handleDecrease} />
-//   }
-//
-// TODO 7: Pass computed values to <OrderSummary>:
-//   <OrderSummary
-//     subtotal={subtotal}
-//     discount={discount}
-//     shipping={SHIPPING}
-//     total={total}
-//   />
-//
-// TODO 8: Pass promo code state to <PromoCode>:
-//   <PromoCode
-//     value={promoCode}
-//     onChange={setPromoCode}
-//     onApply={() => {}}
-//   />
+// Compute order totals from state. Wire up the promo code input.
 // ============================================================
 
 export default function App() {

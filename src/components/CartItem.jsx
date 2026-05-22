@@ -1,39 +1,19 @@
 // ============================================================
 // LAB 1 — JSX & Components
 // ============================================================
-// Move one cart item block from App.jsx into this component.
-// No props yet — hardcoded content is fine for now.
+// Move one cart item block from App.jsx here.
 // ============================================================
 
 // ============================================================
 // LAB 2 — Props
 // ============================================================
-// This component currently renders hardcoded Kirin data.
-// Make it reusable by accepting props.
-//
-// TODO 1: Update the function signature to accept props:
-//   export default function CartItem({ product, quantity })
-//
-// TODO 2: Replace every hardcoded value with the correct prop:
-//   - image src       → {product.image}
-//   - image alt       → {product.name}
-//   - product name    → {product.name}
-//   - description     → {product.description}
-//   - unit price      → formatted from product.price
-//   - line total      → formatted from product.price * quantity
-//
-// Price formatting helper:
-//   (price).toLocaleString('th-TH', { minimumFractionDigits: 2 })
-//
+// Accept product and quantity as props. Replace all hardcoded values.
+// ============================================================
+
 // ============================================================
 // LAB 4 — State & Events
 // ============================================================
-// TODO 3: Accept two more props:
-//   onIncrease  (called when + is clicked)
-//   onDecrease  (called when - is clicked)
-//
-// TODO 4: Wire onClick={onIncrease} to the + button
-// TODO 5: Wire onClick={onDecrease} to the - button
+// Accept and wire up onIncrease and onDecrease callbacks.
 // ============================================================
 
 import kirin from '../assets/kirin.jpg';

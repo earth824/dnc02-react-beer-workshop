@@ -1,22 +1,7 @@
 // ============================================================
 // LAB 5 — Derived State & Conditional Rendering
 // ============================================================
-// Make the promo code input controlled and wire up the Apply button.
-//
-// TODO 1: Accept props:
-//   value     — current input value (string)
-//   onChange  — called with new string when the user types
-//   onApply   — called when Apply is clicked
-//
-// TODO 2: Wire the input:
-//   value={value}
-//   onChange={(e) => onChange(e.target.value)}
-//
-// TODO 3: Wire the Apply button:
-//   onClick={onApply}
-//
-// TODO 4: Enable the Apply button only when value.trim().length > 0
-//         (remove the hardcoded disabled attribute)
+// Make the input controlled and wire up the Apply button.
 // ============================================================
 
 export default function PromoCode() {
