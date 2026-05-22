@@ -22,12 +22,14 @@ Choose a branch based on how much guidance you want:
 
 | Branch | Who it's for | What you get |
 |--------|-------------|--------------|
+| `main` | Starting point | Clean template — no hints, no comments |
 | `starter` | Needs full guidance | Step-by-step TODOs with code examples |
 | `guided` | Wants structure, not code | Numbered TODOs, no code examples |
 | `challenge` | Self-directed | Lab name + 1-line objective only |
 | `solution` | Instructor / reference | Fully implemented with best practices |
 
 ```bash
+git checkout main       # clean template (default)
 git checkout starter    # most guidance
 git checkout guided     # medium guidance
 git checkout challenge  # minimal hints
